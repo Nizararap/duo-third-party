@@ -4,13 +4,14 @@ Bagian ini menjelaskan cara mendapatkan source komponen yang wajib tersedia. Sou
 
 ## PRoot dan talloc
 
-Status: source PRoot yang persis dipakai build DUO perlu ditambahkan ke repo ini (arsip source + catatan versi dan skrip build).
+Source PRoot yang dipakai build DUO ada di folder sources/proot/.
+Versi build: v5.1.107.77-2-g81b37778-dirty. Lisensi: GPL-2.0-or-later. Talloc di dalamnya: LGPL-3.0-or-later.
 
 Upstream: https://github.com/termux/proot
 
 ## sora-editor dan language-textmate
 
-Paket: `io.github.rosemoe:editor-bom:0.23.7` (editor, language-textmate).
+Paket: io.github.rosemoe:editor-bom:0.23.7 (editor, language-textmate).
 
 Upstream: https://github.com/Rosemoe/sora-editor (tag/commit sesuai versi 0.23.7)
 
@@ -22,7 +23,7 @@ Upstream: https://github.com/eclipse-tm4e/tm4e (lisensi EPL-2.0)
 
 ## libVLC
 
-Paket: `org.videolan.android:libvlc-all:3.6.4`.
+Paket: org.videolan.android:libvlc-all:3.6.4.
 
 Upstream: https://code.videolan.org/videolan/vlc-android (tag 3.6.4)
 
