@@ -13,6 +13,7 @@ Teks lisensi lengkap juga ada di dalam APK DUO pada folder `assets/licenses`. Ta
 - OFL-1.1: https://spdx.org/licenses/OFL-1.1.html
 - Unlicense: https://spdx.org/licenses/Unlicense.html
 - 0BSD: https://spdx.org/licenses/0BSD.html
-- Lisensi PDFium dan komponennya: lihat folder `assets/licenses/pdfium` di APK DUO.
-- Teks LGPL-2.1 sora-editor: lihat `assets/licenses/sora-editor-LGPL-2.1.txt` di APK DUO.
-- Lisensi font terminal: lihat `assets/licenses/terminal-fonts.txt` di APK DUO.
+- Lisensi PDFium dan komponennya: `assets/licenses/pdfium` di APK DUO.
+- Teks LGPL-2.1 sora-editor: `assets/licenses/sora-editor-LGPL-2.1.txt` di APK DUO.
+- Lisensi font terminal: `assets/licenses/terminal-fonts.txt` di APK DUO.
+- Notice toolchain (NDK, CMake/Ninja, Temurin, Ubuntu): `assets/toolchains/licenses` di APK DUO.
