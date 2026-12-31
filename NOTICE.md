@@ -8,7 +8,7 @@ Daftar komponen pihak ketiga yang dipakai aplikasi DUO (Android). Tanggal: 2026-
 |---|---|---|---|
 | PRoot (libproot.so, libloader.so) | v5.1.107.77-2-g81b37778-dirty | GPL-2.0-or-later | Program terpisah. Source ada di `sources/proot/`. |
 | talloc (di dalam PRoot) | ikut source PRoot | LGPL-3.0-or-later | Ada di `sources/proot/talloc/`. |
-| sora-editor (io.github.rosemoe:editor, editor-bom) | 0.23.7 | LGPL-2.1 | Library masuk ke DEX. Lihat `SOURCES.md`. |
+| sora-editor (io.github.rosemoe:editor, editor-bom) | 0.23.7 | LGPL-2.1 | Library masuk ke DEX. Source upstream + relink kit object code ada di rilis `sora-relink-0.23.7`. Lihat `SOURCES.md`. |
 | language-textmate (io.github.rosemoe) | 0.23.7 | LGPL-2.1 | Bagian dari sora-editor. |
 | tm4e (di dalam language-textmate) | - | EPL-2.0 | Source untuk file EPL tersedia di upstream. |
 | Grammar Java di `assets/textmate/java` | dari redhat-developer/vscode-java | EPL-2.0 | Bagian dari grammar editor. Source tersedia di upstream. |
