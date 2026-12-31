@@ -17,3 +17,5 @@ Teks lisensi lengkap juga ada di dalam APK DUO pada folder `assets/licenses`. Ta
 - Teks LGPL-2.1 sora-editor: `assets/licenses/sora-editor-LGPL-2.1.txt` di APK DUO.
 - Lisensi font terminal: `assets/licenses/terminal-fonts.txt` di APK DUO.
 - Notice toolchain (NDK, CMake/Ninja, Temurin, Ubuntu): `assets/toolchains/licenses` di APK DUO.
+- UnRAR: teks lengkap di `licenses/unrar-LICENSE.txt` (repo ini), paragraf syaratnya juga ada di `NOTICE.md` dan di source DUO `app/src/main/cpp/unrar/license.txt`.
+- Grammar dan tema editor: `assets/textmate/LICENSE-vscode.txt` (MIT, VS Code) dan `assets/textmate/kotlin/LICENSE.txt` (MIT) di APK DUO; rincian ada di `NOTICE.md`.
