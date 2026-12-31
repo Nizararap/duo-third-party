@@ -29,3 +29,13 @@ Diunduh dari sumber resmi masing-masing dan dijalankan sebagai program terpisah 
 
 - libVLC sudah dihapus dari DUO pada 2026-12-31, jadi tidak ada lagi kewajiban source libVLC.
 - Kalau ada perubahan pada daftar dependency DUO, repo ini perlu diperbarui bersamaan.
+
+## sora-editor relink kit (LGPL-2.1)
+
+Kelas sora-editor (`editor` dan `language-textmate` 0.23.7) ada di DEX aplikasi DUO. Untuk memenuhi LGPL-2.1 bagian 6(a), tersedia relink kit publik di rilis `sora-relink-0.23.7`:
+- `sora-editor-0.23.7-source.zip`: source Sora dan tm4e (EPL-2.0) persis versi tersebut.
+- `duo-1.0-relink-base.apk`: object code DUO (DEX R8) tanpa kelas Sora/tm4e, resources, assets, manifest, native libs.
+- `sora-relink-tools-0.23.7.zip`: skrip build DEX Sora dan relink APK, lisensi, README.
+- `CHECKSUMS.txt`: SHA-256.
+
+Pengguna boleh melakukan reverse engineering sebatas keperluan relink dengan Sora modifikasi. Petunjuk ada di `sora-relink/README.md`.
