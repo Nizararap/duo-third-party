@@ -11,7 +11,6 @@ Daftar komponen pihak ketiga yang dipakai aplikasi DUO (Android). Tanggal: 2026-
 | sora-editor (io.github.rosemoe:editor, editor-bom) | 0.23.7 | LGPL-2.1 | Library masuk ke DEX. Lihat `SOURCES.md`. |
 | language-textmate (io.github.rosemoe) | 0.23.7 | LGPL-2.1 | Bagian dari sora-editor. |
 | tm4e (di dalam language-textmate) | - | EPL-2.0 | Source untuk file EPL tersedia di upstream. |
-| libVLC (org.videolan.android:libvlc-all) | 3.6.4 | LGPL-2.1-or-later | Library .so terpisah. Source versi sama ada di upstream. |
 | desugar_jdk_libs_nio | 2.1.5 | GPL-2.0 with Classpath Exception | Exception mengizinkan aplikasi tertutup. |
 | Ubuntu rootfs 24.04.5, Temurin JDK 21, toolchain NDK | - | campuran, termasuk GPL | Tidak dibundel di APK. Diunduh dari sumber resmi saat dibutuhkan dan dijalankan sebagai program terpisah. |
 
@@ -31,8 +30,9 @@ Daftar komponen pihak ketiga yang dipakai aplikasi DUO (Android). Tanggal: 2026-
 - Lisensi tiap grammar dan tema di `assets/textmate`.
 - Asal file `termux-shared-LICENSE.md`.
 - Asal ikon, gambar, dan testkey.
-- Apakah AAR libVLC membawa modul GPL.
 
-## 5. Catatan aplikasi
+## 5. Catatan
 
-Layar Open Source Components di aplikasi DUO menautkan ke repo ini. Teks lisensi lengkap ada di dalam APK pada folder `assets/licenses`.
+- libVLC sudah dihapus dari DUO pada 2026-12-31 (fallback video sekarang memakai aplikasi lain).
+- Layar Open Source Components di aplikasi DUO menautkan ke repo ini.
+- Teks lisensi lengkap ada di dalam APK pada folder `assets/licenses`.
