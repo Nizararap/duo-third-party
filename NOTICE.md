@@ -17,8 +17,8 @@ Daftar komponen pihak ketiga yang dipakai aplikasi DUO (Android). Tanggal: 2026-
 
 ## 2. Lisensi longgar (cukup cantumkan lisensi)
 
-- Apache-2.0: AndroidX, Jetpack Compose, Material 3, Media3, Kotlin, kotlinx.coroutines, kotlinx.serialization, OkHttp, Okio, Coil, Telephoto, ARSCLib, Zip4j, Apache Commons Compress, apksig, libsu, Shizuku API/provider, baksmali/smali, terminal-emulator dan terminal-view (pengecualian lisensi Termux), Gson, joni, jcodings, CMake, Ninja, Material Icons/Symbols, grammar Dockerfile (moby).
-- MIT / BSD: PDFium (beserta komponen di dalamnya, lihat `assets/licenses/pdfium` di APK), Zstd-jni, Oniguruma, font Hack, testkey AOSP (Apache-2.0, kunci uji standar Android), grammar Dart (BSD-3-Clause).
+- Apache-2.0: AndroidX, Jetpack Compose, Material 3, Media3, Kotlin, kotlinx.coroutines, kotlinx.serialization, OkHttp, Okio, Coil, Telephoto, ARSCLib, Zip4j, Apache Commons Compress, apksig, libsu, Shizuku API/provider, baksmali/smali, terminal-emulator dan terminal-view (pengecualian lisensi Termux), Gson, joni, jcodings, CMake, Ninja, Material Icons/Symbols, grammar Dockerfile (moby), testkey AOSP.
+- MIT / BSD: PDFium (beserta komponen di dalamnya, lihat `assets/licenses/pdfium` di APK), Zstd-jni, Oniguruma, font Hack, grammar Dart (BSD-3-Clause).
 - OFL-1.1: JetBrains Mono, Source Code Pro.
 - Public domain / 0BSD: XZ for Java, Unlicense.
 
