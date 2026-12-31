@@ -19,3 +19,4 @@ Teks lisensi lengkap juga ada di dalam APK DUO pada folder `assets/licenses`. Ta
 - Notice toolchain (NDK, CMake/Ninja, Temurin, Ubuntu): `assets/toolchains/licenses` di APK DUO.
 - UnRAR: teks lengkap di `licenses/unrar-LICENSE.txt` (repo ini), paragraf syaratnya juga ada di `NOTICE.md` dan di source DUO `app/src/main/cpp/unrar/license.txt`.
 - Grammar dan tema editor: `assets/textmate/LICENSE-vscode.txt` (MIT, VS Code) dan `assets/textmate/kotlin/LICENSE.txt` (MIT) di APK DUO; rincian ada di `NOTICE.md`.
+- Kit relink sora-editor (source, base APK, skrip, lisensi): rilis `sora-relink-0.23.7` dan `sora-relink/README.md`.
